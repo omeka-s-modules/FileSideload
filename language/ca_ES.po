@@ -1,0 +1,186 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2025
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Last-Translator: Rubén Alcaraz Martínez <rubenalcarazmartinez@gmail.com>, 2025\n"
+"Language-Team: Catalan (Spain) (https://app.transifex.com/omeka/teams/14184/ca_ES/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ca_ES\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/Media/Ingester/SideloadDir.php:76 src/Form/ConfigForm.php:15
+msgid "Sideload directory"
+msgstr "Directori de càrrega externa"
+
+#: src/Media/Ingester/SideloadDir.php:103
+msgid "No ingest directory specified"
+msgstr "No s'ha especificat cap directori d'ingesta"
+
+#: src/Media/Ingester/SideloadDir.php:114 src/Media/Ingester/Sideload.php:91
+msgid "No ingest filename specified"
+msgstr "No s'ha especificat cap nom de fitxer."
+
+#: src/Media/Ingester/SideloadDir.php:128
+#, php-format
+msgid ""
+"Cannot sideload file \"%s\". File does not exist or is not inside main "
+"directory or does not have sufficient permissions"
+msgstr ""
+"No es pot carregar el fitxer \"%s\". El fitxer no existeix, no està dins del"
+" directori principal o no teniu permisos suficients."
+
+#: src/Media/Ingester/SideloadDir.php:137
+#, php-format
+msgid ""
+"Cannot sideload file \"%s\": ingestion of directory \"%s\" is not set "
+"recursive"
+msgstr ""
+"No es pot carregar el fitxer \"%s\": la ingesta del directori \"%s\" no està"
+" configurada com a recursiva."
+
+#: src/Media/Ingester/SideloadDir.php:153 src/Media/Ingester/Sideload.php:116
+#, php-format
+msgid "Cannot sideload file \"%s\". File cannot be copied to the temp directory"
+msgstr ""
+
+#: src/Media/Ingester/SideloadDir.php:188
+msgid "No directory: add directories in the directory or check its path"
+msgstr ""
+"No s'ha trobat cap directori: afegeix directoris dins del directori o "
+"comprova la seva ruta."
+
+#: src/Media/Ingester/SideloadDir.php:190
+msgid ""
+"Select a directory to sideload all files inside… (only first ones are "
+"listed)"
+msgstr ""
+"Seleccioneu un directori per carregar externament tots els fitxers que "
+"conté… (només es mostren els primers)"
+
+#: src/Media/Ingester/SideloadDir.php:192
+msgid "Select a directory to sideload all files inside…"
+msgstr "Seleccioneu un directori per carregar tots els fitxers que conté…"
+
+#: src/Media/Ingester/SideloadDir.php:198
+msgid "Directory"
+msgstr "Directori"
+
+#: src/Media/Ingester/SideloadDir.php:199
+msgid "Directories and files without sufficient permissions are skipped."
+msgstr ""
+"S'ometran els directoris i fitxers que no tinguin permisos suficients."
+
+#: src/Media/Ingester/SideloadDir.php:211
+msgid "Ingest directory recursively"
+msgstr "Ingesta el directori recursivament"
+
+#: src/Media/Ingester/SideloadDir.php:326 Module.php:124 Module.php:134
+msgid "No ingest directory specified."
+msgstr "No s'ha especificat cap directori per a la ingesta."
+
+#: src/Media/Ingester/SideloadDir.php:332 Module.php:139
+msgid "Illegal ingest directory specified."
+msgstr "S'ha especificat un directori d'ingesta incorrecte."
+
+#: src/Media/Ingester/SideloadDir.php:346 Module.php:154
+#, php-format
+msgid ""
+"Ingest directory \"%s\" is not writeable but the config requires deletion "
+"after upload."
+msgstr ""
+"El directori d'ingesta \"%s\" no es pot escriure i la configuració requereix"
+" la supressió després de la càrrega de fitxers."
+
+#: src/Media/Ingester/SideloadDir.php:351 Module.php:159
+#, php-format
+msgid "Invalid ingest directory \"%s\" specified: not a directory"
+msgstr ""
+"S'ha especificat un directori d'ingesta invàlid \"%s\" : no és un directori"
+
+#: src/Media/Ingester/SideloadDir.php:356 Module.php:164
+#, php-format
+msgid ""
+"Invalid ingest directory \"%s\" specified: incorrect path or insufficient "
+"permissions"
+msgstr ""
+"S'ha especificat un directori d'ingesta invàlid \"%s\" : ruta incorrecte o "
+"permisos insuficients"
+
+#: src/Media/Ingester/Sideload.php:69
+msgid "Sideload"
+msgstr "Càrrega externa"
+
+#: src/Media/Ingester/Sideload.php:103
+#, php-format
+msgid ""
+"Cannot sideload file \"%s\". File does not exist or does not have sufficient"
+" permissions"
+msgstr ""
+"No es pot carregar externament el fitxer \"%s\". El fitxer no existeix o no "
+"teniu permisos suficients."
+
+#: src/Media/Ingester/Sideload.php:143
+msgid "No file: add files in the directory or check its path"
+msgstr ""
+"No s'ha trobat cap fitxer: afegeix fitxers al directori o comprova la seva "
+"ruta."
+
+#: src/Media/Ingester/Sideload.php:145
+msgid "Select a file to sideload… (only first ones are listed)"
+msgstr "Selecciona un fitxer per carregar… (només es mostren els primers)"
+
+#: src/Media/Ingester/Sideload.php:147
+msgid "Select a file to sideload…"
+msgstr "Selecciona un fitxer per carregar…"
+
+#: src/Form/ConfigForm.php:16
+msgid ""
+"Enter the absolute path to the directory where files to be sideloaded will "
+"be added. The directory can be anywhere on your server."
+msgstr ""
+"Introduïu la ruta absoluta del directori on s'afegiran els fitxers que es "
+"carregaran externament. El directori pot estar en qualsevol lloc del vostre "
+"servidor."
+
+#: src/Form/ConfigForm.php:27
+msgid "Delete sideloaded file?"
+msgstr "Voleu suprimir el fitxer carregat externament?"
+
+#: src/Form/ConfigForm.php:28
+msgid ""
+"Do you want to delete a file from the sideload directory after it has been "
+"sideloaded? If so, the directory must be server-writable."
+msgstr ""
+"Voleu suprimir el fitxer del directori de càrrega externa després que s'hagi"
+" carregat? Si és així, el directori ha de tenir permisos d'escriptura al "
+"servidor."
+
+#: src/Form/ConfigForm.php:41
+msgid "Maximum number of files to list"
+msgstr "Nombre màxim de fitxers a llistar"
+
+#: src/Form/ConfigForm.php:52
+msgid "Maximum number of directories to list"
+msgstr "Nombre màxim de directoris a llistar"
+
+#: src/Form/ConfigForm.php:72
+msgid ""
+"The provided sideload directory is not a directory or does not have "
+"sufficient permissions."
+msgstr ""
+"El directori de càrrega externa proporcionat no és un directori o no té "
+"permisos suficients."
+
+#: Module.php:174
+#, php-format
+msgid "Ingest directory \"%s\" is empty."
+msgstr "El directori d'ingesta \"%s\" és buit."

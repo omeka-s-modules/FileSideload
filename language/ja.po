@@ -10,48 +10,119 @@
 msgid ""
 msgstr ""
 "Last-Translator: Naosuke Okamoto, 2019\n"
-"Language-Team: Japanese (https://www.transifex.com/omeka/teams/14184/ja/)\n"
+"Language-Team: Japanese (https://app.transifex.com/omeka/teams/14184/ja/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: ja\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: Module.php:124 Module.php:134 src/Media/Ingester/SideloadDir.php:314
+#: src/Media/Ingester/SideloadDir.php:76 src/Form/ConfigForm.php:15
+msgid "Sideload directory"
+msgstr "サイドロードするディレクトリ"
+
+#: src/Media/Ingester/SideloadDir.php:103
+msgid "No ingest directory specified"
+msgstr ""
+
+#: src/Media/Ingester/SideloadDir.php:114 src/Media/Ingester/Sideload.php:91
+msgid "No ingest filename specified"
+msgstr "取り込みファイル名が指定されていません"
+
+#: src/Media/Ingester/SideloadDir.php:128
+#, php-format
+msgid ""
+"Cannot sideload file \"%s\". File does not exist or is not inside main "
+"directory or does not have sufficient permissions"
+msgstr ""
+
+#: src/Media/Ingester/SideloadDir.php:137
+#, php-format
+msgid ""
+"Cannot sideload file \"%s\": ingestion of directory \"%s\" is not set "
+"recursive"
+msgstr ""
+
+#: src/Media/Ingester/SideloadDir.php:153 src/Media/Ingester/Sideload.php:116
+#, php-format
+msgid "Cannot sideload file \"%s\". File cannot be copied to the temp directory"
+msgstr ""
+
+#: src/Media/Ingester/SideloadDir.php:188
+msgid "No directory: add directories in the directory or check its path"
+msgstr ""
+
+#: src/Media/Ingester/SideloadDir.php:190
+msgid ""
+"Select a directory to sideload all files inside… (only first ones are "
+"listed)"
+msgstr ""
+
+#: src/Media/Ingester/SideloadDir.php:192
+msgid "Select a directory to sideload all files inside…"
+msgstr ""
+
+#: src/Media/Ingester/SideloadDir.php:198
+msgid "Directory"
+msgstr ""
+
+#: src/Media/Ingester/SideloadDir.php:199
+msgid "Directories and files without sufficient permissions are skipped."
+msgstr ""
+
+#: src/Media/Ingester/SideloadDir.php:211
+msgid "Ingest directory recursively"
+msgstr ""
+
+#: src/Media/Ingester/SideloadDir.php:326 Module.php:124 Module.php:134
 msgid "No ingest directory specified."
 msgstr ""
 
-#: Module.php:139 src/Media/Ingester/SideloadDir.php:320
+#: src/Media/Ingester/SideloadDir.php:332 Module.php:139
 msgid "Illegal ingest directory specified."
 msgstr ""
 
-#: Module.php:154 src/Media/Ingester/SideloadDir.php:334
+#: src/Media/Ingester/SideloadDir.php:346 Module.php:154
 #, php-format
 msgid ""
 "Ingest directory \"%s\" is not writeable but the config requires deletion "
 "after upload."
 msgstr ""
 
-#: Module.php:159 src/Media/Ingester/SideloadDir.php:339
+#: src/Media/Ingester/SideloadDir.php:351 Module.php:159
 #, php-format
 msgid "Invalid ingest directory \"%s\" specified: not a directory"
 msgstr ""
 
-#: Module.php:164 src/Media/Ingester/SideloadDir.php:344
+#: src/Media/Ingester/SideloadDir.php:356 Module.php:164
 #, php-format
 msgid ""
 "Invalid ingest directory \"%s\" specified: incorrect path or insufficient "
 "permissions"
 msgstr ""
 
-#: Module.php:174
+#: src/Media/Ingester/Sideload.php:69
+msgid "Sideload"
+msgstr "サイドロード：公式サイト以外からのファイル読込"
+
+#: src/Media/Ingester/Sideload.php:103
 #, php-format
-msgid "Ingest directory \"%s\" is empty."
+msgid ""
+"Cannot sideload file \"%s\". File does not exist or does not have sufficient"
+" permissions"
+msgstr "ファイル \"%s\"  を読み込むことはできません。ファイルが存在しないか、十分な権限がありません"
+
+#: src/Media/Ingester/Sideload.php:143
+msgid "No file: add files in the directory or check its path"
+msgstr "ファイルなし：ディレクトリにファイルを追加するか、パスを確認してください"
+
+#: src/Media/Ingester/Sideload.php:145
+msgid "Select a file to sideload… (only first ones are listed)"
 msgstr ""
 
-#: src/Form/ConfigForm.php:15 src/Media/Ingester/SideloadDir.php:76
-msgid "Sideload directory"
-msgstr "サイドロードするディレクトリ"
+#: src/Media/Ingester/Sideload.php:147
+msgid "Select a file to sideload…"
+msgstr ""
 
 #: src/Form/ConfigForm.php:16
 msgid ""
@@ -84,73 +155,7 @@ msgid ""
 "sufficient permissions."
 msgstr "提供されているサイドロードディレクトリがディレクトリではないか、十分な権限がありません。"
 
-#: src/Media/Ingester/Sideload.php:69
-msgid "Sideload"
-msgstr "サイドロード：公式サイト以外からのファイル読込"
-
-#: src/Media/Ingester/Sideload.php:91 src/Media/Ingester/SideloadDir.php:114
-msgid "No ingest filename specified"
-msgstr "取り込みファイル名が指定されていません"
-
-#: src/Media/Ingester/Sideload.php:103
+#: Module.php:174
 #, php-format
-msgid ""
-"Cannot sideload file \"%s\". File does not exist or does not have sufficient"
-" permissions"
-msgstr "ファイル \"%s\"  を読み込むことはできません。ファイルが存在しないか、十分な権限がありません"
-
-#: src/Media/Ingester/Sideload.php:136
-msgid "No file: add files in the directory or check its path"
-msgstr "ファイルなし：ディレクトリにファイルを追加するか、パスを確認してください"
-
-#: src/Media/Ingester/Sideload.php:138
-msgid "Select a file to sideload… (only first ones are listed)"
-msgstr ""
-
-#: src/Media/Ingester/Sideload.php:140
-msgid "Select a file to sideload…"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:103
-msgid "No ingest directory specified"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:128
-#, php-format
-msgid ""
-"Cannot sideload file \"%s\". File does not exist or is not inside main "
-"directory or does not have sufficient permissions"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:137
-#, php-format
-msgid ""
-"Cannot sideload file \"%s\": ingestion of directory \"%s\" is not set "
-"recursive"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:180
-msgid "No directory: add directories in the directory or check its path"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:182
-msgid ""
-"Select a directory to sideload all files inside… (only first ones are "
-"listed)"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:184
-msgid "Select a directory to sideload all files inside…"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:190
-msgid "Directory"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:191
-msgid "Directories and files without sufficient permissions are skipped."
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:203
-msgid "Ingest directory recursively"
+msgid "Ingest directory \"%s\" is empty."
 msgstr ""

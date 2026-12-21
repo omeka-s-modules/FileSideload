@@ -1,0 +1,181 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+# Translators:
+# Iametza Interaktiboa, 2022
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Last-Translator: Iametza Interaktiboa, 2022\n"
+"Language-Team: Basque (https://app.transifex.com/omeka/teams/14184/eu/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: eu\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/Media/Ingester/SideloadDir.php:76 src/Form/ConfigForm.php:15
+msgid "Sideload directory"
+msgstr "Albo karga karpeta"
+
+#: src/Media/Ingester/SideloadDir.php:103
+msgid "No ingest directory specified"
+msgstr "Ez da txertatzeko karpeta zehaztu"
+
+#: src/Media/Ingester/SideloadDir.php:114 src/Media/Ingester/Sideload.php:91
+msgid "No ingest filename specified"
+msgstr "Ez da txertatzeko fitxategia zehaztu"
+
+#: src/Media/Ingester/SideloadDir.php:128
+#, php-format
+msgid ""
+"Cannot sideload file \"%s\". File does not exist or is not inside main "
+"directory or does not have sufficient permissions"
+msgstr ""
+"Ezin da \"%s\" fitxategia albo kargatu. Fitxategia ez da existitizen edo ez "
+"dago karpeta nagusiaren barruan edo ez dauzkazu nahikoa baimen."
+
+#: src/Media/Ingester/SideloadDir.php:137
+#, php-format
+msgid ""
+"Cannot sideload file \"%s\": ingestion of directory \"%s\" is not set "
+"recursive"
+msgstr ""
+"Ezin da ezabatu \"%s\" albo karga fitxategia: txertatzeko \"%s\" karpeta ez "
+"dago errekurtsibo bezala zehaztuta"
+
+#: src/Media/Ingester/SideloadDir.php:153 src/Media/Ingester/Sideload.php:116
+#, php-format
+msgid "Cannot sideload file \"%s\". File cannot be copied to the temp directory"
+msgstr ""
+
+#: src/Media/Ingester/SideloadDir.php:188
+msgid "No directory: add directories in the directory or check its path"
+msgstr "Karpetarik ez: gehitu karpetak karpetan edo berrikusi helbidea"
+
+#: src/Media/Ingester/SideloadDir.php:190
+msgid ""
+"Select a directory to sideload all files inside… (only first ones are "
+"listed)"
+msgstr ""
+"Hautatu karpeta bere barneko fitxategi guztiak albo kargatzeko... "
+"(lehenengoak bakarrik zerrendatzen dira)"
+
+#: src/Media/Ingester/SideloadDir.php:192
+msgid "Select a directory to sideload all files inside…"
+msgstr "Hautatu karpeta bere barneko fitxategi guztiak albo kargatzeko..."
+
+#: src/Media/Ingester/SideloadDir.php:198
+msgid "Directory"
+msgstr "Karpeta"
+
+#: src/Media/Ingester/SideloadDir.php:199
+msgid "Directories and files without sufficient permissions are skipped."
+msgstr ""
+"Gutxieneko baimenik ez duten karpeta zein fitxategiak salto egiten dira."
+
+#: src/Media/Ingester/SideloadDir.php:211
+msgid "Ingest directory recursively"
+msgstr "Txertatu karpeta errekurtsiboki"
+
+#: src/Media/Ingester/SideloadDir.php:326 Module.php:124 Module.php:134
+msgid "No ingest directory specified."
+msgstr "Ez da zehaztu karpeta txertatzeko modurik."
+
+#: src/Media/Ingester/SideloadDir.php:332 Module.php:139
+msgid "Illegal ingest directory specified."
+msgstr "Txertatzeko karpeta desegokia zehaztu da."
+
+#: src/Media/Ingester/SideloadDir.php:346 Module.php:154
+#, php-format
+msgid ""
+"Ingest directory \"%s\" is not writeable but the config requires deletion "
+"after upload."
+msgstr ""
+"Txertatzeko \"%s\" karpetan ezin da idatzi, baina konfigurazioak ezabatzea "
+"eskatzen du igo eta gero."
+
+#: src/Media/Ingester/SideloadDir.php:351 Module.php:159
+#, php-format
+msgid "Invalid ingest directory \"%s\" specified: not a directory"
+msgstr "Txertatzeko \"%s\" karpeta desegokia zehaztu da: ez da karpeta bat"
+
+#: src/Media/Ingester/SideloadDir.php:356 Module.php:164
+#, php-format
+msgid ""
+"Invalid ingest directory \"%s\" specified: incorrect path or insufficient "
+"permissions"
+msgstr ""
+"Txertatzeko \"%s\" karpeta desegokia zehaztu da: helbide desegokia edo "
+"baimen gutxiegi"
+
+#: src/Media/Ingester/Sideload.php:69
+msgid "Sideload"
+msgstr "Alboko karga"
+
+#: src/Media/Ingester/Sideload.php:103
+#, php-format
+msgid ""
+"Cannot sideload file \"%s\". File does not exist or does not have sufficient"
+" permissions"
+msgstr ""
+"Ezin da albo kargatu \"%s\" fitxategia. Fitxategia ez dago edota ez duzu "
+"nahikoa baimenik"
+
+#: src/Media/Ingester/Sideload.php:143
+msgid "No file: add files in the directory or check its path"
+msgstr "Fitxategirik ez: gehitu fitxategiak karpeta edo berrikusi helbidea"
+
+#: src/Media/Ingester/Sideload.php:145
+msgid "Select a file to sideload… (only first ones are listed)"
+msgstr ""
+"Hautatu albo kargatzeko fitxategia... (lehenengoak bakarrik daude "
+"zerrendatuta)"
+
+#: src/Media/Ingester/Sideload.php:147
+msgid "Select a file to sideload…"
+msgstr "Hautatu albo kargatzeko fitxategia..."
+
+#: src/Form/ConfigForm.php:16
+msgid ""
+"Enter the absolute path to the directory where files to be sideloaded will "
+"be added. The directory can be anywhere on your server."
+msgstr ""
+"Sartu albo kargara gehituko diren fitxategiak dauden karpetarako helbide "
+"abosulutua. Karpeta zure zerbitzariko edozein lekutan egon daiteke."
+
+#: src/Form/ConfigForm.php:27
+msgid "Delete sideloaded file?"
+msgstr "Ezabatu albo kargako fitxategia?"
+
+#: src/Form/ConfigForm.php:28
+msgid ""
+"Do you want to delete a file from the sideload directory after it has been "
+"sideloaded? If so, the directory must be server-writable."
+msgstr ""
+"Nahi duzu fitxategia albo kargatua izan ondoren albo kargako karpetatik "
+"ezabatzea? Ala bada, zerbitzariak karpetan idazteko baimena izan behar du. "
+
+#: src/Form/ConfigForm.php:41
+msgid "Maximum number of files to list"
+msgstr "Zerrendatzeko gehienezko fitxategi kopurua"
+
+#: src/Form/ConfigForm.php:52
+msgid "Maximum number of directories to list"
+msgstr "Zerrendatzeko gehienezko karpeta kopurua"
+
+#: src/Form/ConfigForm.php:72
+msgid ""
+"The provided sideload directory is not a directory or does not have "
+"sufficient permissions."
+msgstr ""
+"Zehaztutako albo karga karpeta ez da karpeta bat edo ez dauzka nahikoa "
+"baimen."
+
+#: Module.php:174
+#, php-format
+msgid "Ingest directory \"%s\" is empty."
+msgstr "Txertatzeko \"%s\" karpeta hutsik dago."

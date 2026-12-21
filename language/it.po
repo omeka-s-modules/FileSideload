@@ -5,54 +5,139 @@
 # 
 # Translators:
 # Tommaso Vitale, 2019
-# Giorgio Comai <g@giorgiocomai.eu>, 2020
+# Giorgio Comai <g@giorgiocomai.eu>, 2024
 # 
 #, fuzzy
 msgid ""
 msgstr ""
-"Last-Translator: Giorgio Comai <g@giorgiocomai.eu>, 2020\n"
-"Language-Team: Italian (https://www.transifex.com/omeka/teams/14184/it/)\n"
+"Last-Translator: Giorgio Comai <g@giorgiocomai.eu>, 2024\n"
+"Language-Team: Italian (https://app.transifex.com/omeka/teams/14184/it/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: it\n"
 "Plural-Forms: nplurals=3; plural=n == 1 ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
-#: Module.php:124 Module.php:134 src/Media/Ingester/SideloadDir.php:314
+#: src/Media/Ingester/SideloadDir.php:76 src/Form/ConfigForm.php:15
+msgid "Sideload directory"
+msgstr "Sideload directory"
+
+#: src/Media/Ingester/SideloadDir.php:103
+msgid "No ingest directory specified"
+msgstr "Nessuna cartella di ingestione specificata"
+
+#: src/Media/Ingester/SideloadDir.php:114 src/Media/Ingester/Sideload.php:91
+msgid "No ingest filename specified"
+msgstr "Nessun nome di file per ingestione specificato"
+
+#: src/Media/Ingester/SideloadDir.php:128
+#, php-format
+msgid ""
+"Cannot sideload file \"%s\". File does not exist or is not inside main "
+"directory or does not have sufficient permissions"
+msgstr ""
+"Non può essere effettuato il caricamento del file \"%s\". Il file non esiste"
+" o non nella cartella principale o non ha permessi sufficienti"
+
+#: src/Media/Ingester/SideloadDir.php:137
+#, php-format
+msgid ""
+"Cannot sideload file \"%s\": ingestion of directory \"%s\" is not set "
+"recursive"
+msgstr ""
+"Non può essere effettuato il caricamento del file \"%s\": ingestione della "
+"cartella \"%s\" non è impostata come ricorsiva"
+
+#: src/Media/Ingester/SideloadDir.php:153 src/Media/Ingester/Sideload.php:116
+#, php-format
+msgid "Cannot sideload file \"%s\". File cannot be copied to the temp directory"
+msgstr ""
+
+#: src/Media/Ingester/SideloadDir.php:188
+msgid "No directory: add directories in the directory or check its path"
+msgstr ""
+"Nessuna cartella: aggiungi cartelle alla cartella o verifica il percorso"
+
+#: src/Media/Ingester/SideloadDir.php:190
+msgid ""
+"Select a directory to sideload all files inside… (only first ones are "
+"listed)"
+msgstr ""
+"Seleziona una cartella per caricare tutti i file in essa contenuti... (solo "
+"i primi file sono elencati)"
+
+#: src/Media/Ingester/SideloadDir.php:192
+msgid "Select a directory to sideload all files inside…"
+msgstr "Seleziona una cartella per caricare tutti i file in essa contenuti..."
+
+#: src/Media/Ingester/SideloadDir.php:198
+msgid "Directory"
+msgstr "Cartella"
+
+#: src/Media/Ingester/SideloadDir.php:199
+msgid "Directories and files without sufficient permissions are skipped."
+msgstr "Cartelle e file senza i permessi sufficienti sono ignorate."
+
+#: src/Media/Ingester/SideloadDir.php:211
+msgid "Ingest directory recursively"
+msgstr "Ingestione della cartella ricorsiva"
+
+#: src/Media/Ingester/SideloadDir.php:326 Module.php:124 Module.php:134
 msgid "No ingest directory specified."
-msgstr ""
+msgstr "Nessuna cartella di ingestione specificata."
 
-#: Module.php:139 src/Media/Ingester/SideloadDir.php:320
+#: src/Media/Ingester/SideloadDir.php:332 Module.php:139
 msgid "Illegal ingest directory specified."
-msgstr ""
+msgstr "Cartella di ingestione specificata non accettabile."
 
-#: Module.php:154 src/Media/Ingester/SideloadDir.php:334
+#: src/Media/Ingester/SideloadDir.php:346 Module.php:154
 #, php-format
 msgid ""
 "Ingest directory \"%s\" is not writeable but the config requires deletion "
 "after upload."
 msgstr ""
+"Non è possibile scrivere nella cartella di ingestione \"%s\" ma la "
+"configurazione richiede la cancellazione dopo l'upload."
 
-#: Module.php:159 src/Media/Ingester/SideloadDir.php:339
+#: src/Media/Ingester/SideloadDir.php:351 Module.php:159
 #, php-format
 msgid "Invalid ingest directory \"%s\" specified: not a directory"
 msgstr ""
+"Cartella di ingestione specificata \"%s\" non è valida: non è una cartella"
 
-#: Module.php:164 src/Media/Ingester/SideloadDir.php:344
+#: src/Media/Ingester/SideloadDir.php:356 Module.php:164
 #, php-format
 msgid ""
 "Invalid ingest directory \"%s\" specified: incorrect path or insufficient "
 "permissions"
 msgstr ""
+"Cartella di ingestione specificata \"%s\" non è valida: percorso errato o "
+"permessi insufficienti"
 
-#: Module.php:174
+#: src/Media/Ingester/Sideload.php:69
+msgid "Sideload"
+msgstr "Sideload"
+
+#: src/Media/Ingester/Sideload.php:103
 #, php-format
-msgid "Ingest directory \"%s\" is empty."
+msgid ""
+"Cannot sideload file \"%s\". File does not exist or does not have sufficient"
+" permissions"
 msgstr ""
+"Non si può sideload file \"%s\". Il file non esiste o non ha sufficente "
+"autorizzazione"
 
-#: src/Form/ConfigForm.php:15 src/Media/Ingester/SideloadDir.php:76
-msgid "Sideload directory"
-msgstr "Sideload directory"
+#: src/Media/Ingester/Sideload.php:143
+msgid "No file: add files in the directory or check its path"
+msgstr "Nessun file: aggiungi file nella cartella o verifica il percorso"
+
+#: src/Media/Ingester/Sideload.php:145
+msgid "Select a file to sideload… (only first ones are listed)"
+msgstr "Selezione un file per il caricamento... (solo i primi sono elencati)"
+
+#: src/Media/Ingester/Sideload.php:147
+msgid "Select a file to sideload…"
+msgstr "Seleziona il file per il sideload"
 
 #: src/Form/ConfigForm.php:16
 msgid ""
@@ -77,11 +162,11 @@ msgstr ""
 
 #: src/Form/ConfigForm.php:41
 msgid "Maximum number of files to list"
-msgstr ""
+msgstr "Numero massimo di file da elencare"
 
 #: src/Form/ConfigForm.php:52
 msgid "Maximum number of directories to list"
-msgstr ""
+msgstr "Numero massimo di cartelle da elencare"
 
 #: src/Form/ConfigForm.php:72
 msgid ""
@@ -91,75 +176,7 @@ msgstr ""
 "La cartella di caricamento indicata non è una cartella o non vi sono "
 "permessi sufficienti per leggerla "
 
-#: src/Media/Ingester/Sideload.php:69
-msgid "Sideload"
-msgstr "Sideload"
-
-#: src/Media/Ingester/Sideload.php:91 src/Media/Ingester/SideloadDir.php:114
-msgid "No ingest filename specified"
-msgstr "Nessun nome di file per ingestione specificato"
-
-#: src/Media/Ingester/Sideload.php:103
+#: Module.php:174
 #, php-format
-msgid ""
-"Cannot sideload file \"%s\". File does not exist or does not have sufficient"
-" permissions"
-msgstr ""
-"Non si può sideload file \"%s\". Il file non esiste o non ha sufficente "
-"autorizzazione"
-
-#: src/Media/Ingester/Sideload.php:136
-msgid "No file: add files in the directory or check its path"
-msgstr "Nessun file: aggiungi file nella cartella o verifica il percorso"
-
-#: src/Media/Ingester/Sideload.php:138
-msgid "Select a file to sideload… (only first ones are listed)"
-msgstr ""
-
-#: src/Media/Ingester/Sideload.php:140
-msgid "Select a file to sideload…"
-msgstr "Seleziona il file per il sideload"
-
-#: src/Media/Ingester/SideloadDir.php:103
-msgid "No ingest directory specified"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:128
-#, php-format
-msgid ""
-"Cannot sideload file \"%s\". File does not exist or is not inside main "
-"directory or does not have sufficient permissions"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:137
-#, php-format
-msgid ""
-"Cannot sideload file \"%s\": ingestion of directory \"%s\" is not set "
-"recursive"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:180
-msgid "No directory: add directories in the directory or check its path"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:182
-msgid ""
-"Select a directory to sideload all files inside… (only first ones are "
-"listed)"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:184
-msgid "Select a directory to sideload all files inside…"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:190
-msgid "Directory"
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:191
-msgid "Directories and files without sufficient permissions are skipped."
-msgstr ""
-
-#: src/Media/Ingester/SideloadDir.php:203
-msgid "Ingest directory recursively"
-msgstr ""
+msgid "Ingest directory \"%s\" is empty."
+msgstr "La cartella di ingestione \"%s\" è vuota."

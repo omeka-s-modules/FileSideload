@@ -1,7 +1,7 @@
 [main]
 host = https://www.transifex.com
 
-[omeka-s.module-FileSideload]
+[o:omeka:p:omeka-s:r:module-FileSideload]
 file_filter = language/<lang>.po
 minimum_perc = 10
 source_file = language/template.pot
