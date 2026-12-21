@@ -227,14 +227,18 @@ class Sideload implements IngesterInterface
      */
     public function verifyFile(\SplFileInfo $fileinfo)
     {
-        if (false === $this->directory) {
+        if (!$this->directory) {
+            // No sideload directory is set, or the one set does not exist.
             return false;
         }
         $realPath = $fileinfo->getRealPath();
         if (false === $realPath) {
             return false;
         }
-        if (0 !== strpos($realPath, $this->directory)) {
+        // The file must be inside the directory. Comparing with the directory
+        // and its separator keeps out a neighbor such as "sideload-private".
+        $directory = rtrim($this->directory, DIRECTORY_SEPARATOR) . DIRECTORY_SEPARATOR;
+        if (0 !== strpos($realPath, $directory)) {
             return false;
         }
         if ($this->deleteFile && !$fileinfo->getPathInfo()->isWritable()) {

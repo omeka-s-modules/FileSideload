@@ -272,7 +272,8 @@ class Module extends AbstractModule
      */
     protected function verifyFileOrDir(\SplFileInfo $fileinfo, bool $isDir = false): ?string
     {
-        if (false === $this->directory) {
+        if (!$this->directory) {
+            // No sideload directory is set, or the one set does not exist.
             return null;
         }
         $realPath = $fileinfo->getRealPath();
@@ -282,7 +283,10 @@ class Module extends AbstractModule
         if ($realPath === $this->directory) {
             return null;
         }
-        if (0 !== strpos($realPath, $this->directory)) {
+        // The file must be inside the directory. Comparing with the directory
+        // and its separator keeps out a neighbor such as "sideload-private".
+        $directory = rtrim($this->directory, DIRECTORY_SEPARATOR) . DIRECTORY_SEPARATOR;
+        if (0 !== strpos($realPath, $directory)) {
             return null;
         }
         if ($this->deleteFile && !$fileinfo->getPathInfo()->isWritable()) {
